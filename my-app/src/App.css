@@ -1,0 +1,28 @@
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+.big {
+  flex: 3;
+}
+
+.side {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sentiment {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.success {
+  background: green;
+}
